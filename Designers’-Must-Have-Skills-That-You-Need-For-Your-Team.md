@@ -1,7 +1,11 @@
-Whether you're seeking to develop an in-house, wish to outsource, or employ an outdoors professional to develop your electronic [product design](https://www.eleken.co/blog-posts/how-to-build-your-perfect-design-team-strategy-for-product-owners) you will require to check their skills and also identify whether those graphics are the right fit for your project. Below is which graphic designs in addition to soft abilities to look out for:
+Whether you're seeking to develop an in-house, wish to outsource, or employ an outdoors professional to develop your electronic product design you will require to check their skills and also identify whether those graphics are the right fit for your project. Below is which graphic designs in addition to soft abilities to look out for:
  
 **1. Design Software**
 The first crucial thing that your designers need to know is various different design software. Depending on the type of project you need to get done, your graphic designers will need different design software skills. For example, if you’re looking to create mockups and prototypes you will need a graphic designer with a strong focus on User Experience (UX) design that knows tools like Figma or InVision. However, if you’re looking to build a website, you will need to look for web design tools like Adobe Photoshop, Sketch, etc. For print, production projects check the designers’ knowledge of Illustrator and InDesign. No designer knows all of the tools available out there, because there are just too many. That’s why it’s important to determine which type of design jobs you want to get done.
+
+If you are interested in more information check out our blog post on:
+https://www.eleken.co/blog-posts/how-to-build-your-perfect-design-team-strategy-for-product-owners
+
 
 **2. Design Principles**
 The next essential skill for graphic designers is their expertise of design concepts. Whether it's an image editing and enhancing job, print work or a digital design, understanding this set of principles really reveals the designers' skills. There's a number of different graphic design principles like balance, hierarchy, alignment, rep, comparison and also even more. Due to the fact that it might be difficult for you to examine those technological abilities yourself, you may intend to look for an outsourcing firm that will recruit those graphic designers for you and inspect their technical as well as soft abilities.
