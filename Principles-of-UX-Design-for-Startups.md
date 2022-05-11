@@ -1,6 +1,5 @@
 Let's have a look at 5 principles for UX design that startups can utilize to optimize their probabilities of success.
-These UX design principles can help you better recognize customers, guarantee a constant experience, and stay clear of losing time and money on unnecessary attributes and rework. Also if you are searching for dive  in into UX Design for sturtups check out this article 
-
+These UX design principles can help you better recognize customers, guarantee a constant experience, and stay clear of losing time and money on unnecessary attributes and rework. Also if you are searching for dive into UX Design for sturtups check out this article [A Quick Dive In Into UX Design for Startups.](https://www.eleken.co/blog-posts/how-to-design-an-app-a-quick-dive-in-into-ux-design-for-startups)
 **Validate with Wireframes**
 UX design focuses on the experience operations than pixel-perfect aesthetic design. With low-fidelity wireframes, you can plainly define something's functions before spending a lot of time on its looks. agreed upon, managers can use wireframes to prepare useful requirements prior to the last is total.
 Certainly, UX doesn't end when you release code. You can utilize wireframes to quickly iterate via verifying new functions prior to spending the moment to design a full interface.
