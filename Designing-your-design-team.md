@@ -3,7 +3,7 @@ Prior to considering the type of designers you need and the roles you're working
 
 For example, when developing electronic products, a common layout team would include a UX lead, UI designers, UX designers, UX scientists, and front-end designers.
 
-Related: [How to build your perfect team](https://www.eleken.co/blog-posts/how-to-find-interview-and-hire-ux-designers-essential-guide-for-product-owners )
+Related: [How to build your perfect team](https://www.eleken.co/blog-posts/how-to-build-your-perfect-design-team-strategy-for-product-owners )
 
 However, as you move from culture to culture, firm to business, and often also department to department, the language adjustments. What's expected of a UX researcher in one is taken care of by a UX developer in another.
 
