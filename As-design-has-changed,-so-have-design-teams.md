@@ -10,7 +10,7 @@ Posted in
 Motivation
 by
 Alison Harshbarger
-[Design agency](https://www.eleken.co/blog-posts/how-to-build-your-perfect-design-team-strategy-for-product-owners) are a lot more complex than ever
+[Design Agency](https://www.eleken.co/blog-posts/how-to-build-your-perfect-design-team-strategy-for-product-owners) are a lot more complex than ever
 We've stated it before, and also we'll say it once more: The days of Design for aesthetic's sake are over. Today, businesses are connecting design straight to company results, which has brought about a change from "trendy" design results to results based upon method as well as the consumer experience.
 
 Simply put, the whole definition of "design" has changed a fair bit over the last few years, which has actually created something of a ripple effect across the sector. It's not just the suggestion of what makes up "excellent design": that has changed-- it's just how the design function obtains performed at an organizational level.
