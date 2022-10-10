@@ -13,7 +13,7 @@ Here are some cases when using a learning management system is a good idea:
 With an LMS, you can automate. You just need to create a training program once and then assign it to all newcomers.
 
 2. Compliance training
-An LMS can help you [keep employees up to date with compliance regulations](https://www.ispringsolutions.com/solutions/compliance-training). With a learning platform, it’s easy to update the training program — you can add new compliance standards to your online course in just a few minutes.
+An LMS can help you keep employees up to date with compliance regulations. With a learning platform, it’s easy to update the training program — you can add new compliance standards to your online course in just a few minutes.
 
 3. Product knowledge training
 With an LMS, you can educate salespeople and other professionals about your company’s products or services. The system allows you to provide just-in-time product training, exactly after new products are released, and deliver refreshers on the back catalog.
